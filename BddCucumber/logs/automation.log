@@ -1,0 +1,27 @@
+2026-12-28 15:22:52 INFO  Hooks - Starting scenario: Login with valid credentials
+2026-12-28 15:22:56 INFO  Hooks - Chrome browser launched successfully
+2026-12-28 15:23:03 INFO  Hooks - OrangeHRM login page opened successfully
+2026-12-28 15:23:05 INFO  LoginSteps - Login page loaded successfully
+2026-12-28 15:23:05 INFO  LoginSteps - Valid username entered
+2026-12-28 15:23:05 INFO  LoginSteps - Valid password entered
+2026-12-28 15:23:05 INFO  LoginSteps - Login button clicked
+2026-12-28 15:23:06 INFO  LoginSteps - Valid login successful - Dashboard displayed
+2026-12-28 15:23:06 INFO  Hooks - Scenario passed: Login with valid credentials
+2026-12-28 15:23:06 INFO  Hooks - Browser session closed
+2026-12-28 15:23:06 INFO  Hooks - Starting scenario: Login with invalid credentials
+2026-12-28 15:23:07 INFO  Hooks - Chrome browser launched successfully
+2026-12-28 15:23:13 INFO  Hooks - OrangeHRM login page opened successfully
+2026-12-28 15:23:14 INFO  LoginSteps - Login page loaded successfully
+2026-12-28 15:23:14 INFO  LoginSteps - Invalid username entered
+2026-12-28 15:23:15 INFO  LoginSteps - Invalid password entered
+2026-12-28 15:23:15 INFO  LoginSteps - Login button clicked
+2026-12-28 15:23:16 INFO  LoginSteps - Invalid credentials message verified successfully
+2026-12-28 15:23:16 INFO  Hooks - Scenario passed: Login with invalid credentials
+2026-12-28 15:23:16 INFO  Hooks - Browser session closed
+2026-12-28 15:23:16 INFO  Hooks - Starting scenario: Verify login page title
+2026-12-28 15:23:17 INFO  Hooks - Chrome browser launched successfully
+2026-12-28 15:23:21 INFO  Hooks - OrangeHRM login page opened successfully
+2026-12-28 15:23:22 INFO  LoginSteps - Login page loaded successfully
+2026-12-28 15:23:22 INFO  LoginSteps - Page title verified successfully
+2026-12-28 15:23:22 INFO  Hooks - Scenario passed: Verify login page title
+2026-12-28 15:23:22 INFO  Hooks - Browser session closed
