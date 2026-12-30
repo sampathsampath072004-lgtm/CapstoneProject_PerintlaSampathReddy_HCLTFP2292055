@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite xmlns:xsi="https://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://testng.org/testng-1.1.xsd" name="Suite">
+
+	<listeners>
+		<listener class-name="TestNGListeners.ExtentReportManager">
+		</listener>
+	</listeners>
+
+
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="TestNGListeners.OrangeHrmListenersDemo"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
